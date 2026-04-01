@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>提示詞庫 - Desktop Commander</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="/" class="logo">Desktop Commander</a>
+        <nav class="nav">
+          <a href="#" class="nav-link active">提示詞庫</a>
+          <a href="#" class="nav-link">MCP 伺服器</a>
+          <a href="#" class="nav-link">方案定價</a>
+          <a href="#" class="nav-link">部落格</a>
+          <a href="#" class="nav-link">下載</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero-title">提示詞庫</h1>
+      <p class="hero-subtitle">精選超過 73 個提示詞，讓 AI 自動化您的日常工作</p>
+    </div>
+  </section>
+
+  <main class="main">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="整理檔案">整理檔案</button>
+        <button class="filter-btn" data-filter="開發工具">開發工具</button>
+        <button class="filter-btn" data-filter="部署設定">部署設定</button>
+        <button class="filter-btn" data-filter="撰寫文件">撰寫文件</button>
+        <button class="filter-btn" data-filter="探索程式庫">探索程式庫</button>
+        <button class="filter-btn" data-filter="自動化任務">自動化任務</button>
+        <button class="filter-btn" data-filter="資料分析">資料分析</button>
+        <button class="filter-btn" data-filter="最佳化工作流程">最佳化工作流程</button>
+        <button class="filter-btn" data-filter="建構功能">建構功能</button>
+      </div>
+
+      <div class="card-grid">
+
+        <a class="card" href="prompts/explain-codebase-or-repository.html" data-category="探索程式庫">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">解析程式庫或專案</h3>
+          <p class="card-desc">理解、分析並記錄你的程式庫</p>
+        </a>
+
+        <a class="card" href="prompts/organise-my-downloads-folder.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">整理下載資料夾</h3>
+          <p class="card-desc">將雜亂的下載資料夾自動整理成子資料夾</p>
+        </a>
+
+        <a class="card" href="prompts/build-a-feature-from-scratch.html" data-category="建構功能">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">建構功能</span>
+          </div>
+          <h3 class="card-title">從零建構功能</h3>
+          <p class="card-desc">根據現有程式庫為應用程式建構新功能</p>
+        </a>
+
+        <a class="card" href="prompts/create-project-documentation.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">建立專案文件</h3>
+          <p class="card-desc">建構結構化知識庫，記錄設計決策</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-cloud-infrastructure.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定雲端基礎架構</h3>
+          <p class="card-desc">使用自然語言部署生產級雲端基礎架構</p>
+        </a>
+
+        <a class="card" href="prompts/clean-up-unused-code.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">清理未使用的程式碼</h3>
+          <p class="card-desc">掃描程式庫找出未使用的匯入與無效函式</p>
+        </a>
+
+        <a class="card" href="prompts/extract-data-from-pdfs.html" data-category="資料分析">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">資料分析</span>
+          </div>
+          <h3 class="card-title">從 PDF 擷取資料</h3>
+          <p class="card-desc">將 PDF 文件中的關鍵資訊擷取為結構化格式</p>
+        </a>
+
+        <a class="card" href="prompts/create-knowledge-base-folder.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">成長中</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">建立知識庫資料夾</h3>
+          <p class="card-desc">建立本機知識庫的資料夾結構</p>
+        </a>
+
+        <a class="card" href="prompts/automate-competitor-research.html" data-category="自動化任務">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">自動化任務</span>
+          </div>
+          <h3 class="card-title">自動化競品研究</h3>
+          <p class="card-desc">自動執行每週競品調查並儲存筆記</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-wordpress-environment.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定 WordPress 開發環境</h3>
+          <p class="card-desc">設定包含相依套件與工具的開發環境</p>
+        </a>
+
+        <a class="card" href="prompts/build-and-deploy-landing-page.html" data-category="建構功能">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">建構功能</span>
+          </div>
+          <h3 class="card-title">建構並部署到達頁面</h3>
+          <p class="card-desc">建立專業的到達頁面並部署至伺服器</p>
+        </a>
+
+        <a class="card" href="prompts/analyze-my-data-file.html" data-category="資料分析">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">分析我的資料檔案</h3>
+          <p class="card-desc">分析你擁有的資料檔案並產生洞察報告</p>
+        </a>
+
+        <a class="card" href="prompts/build-personal-finance-tracker.html" data-category="建構功能">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">建構功能</span>
+          </div>
+          <h3 class="card-title">建構個人財務追蹤器</h3>
+          <p class="card-desc">建立完整的網頁應用程式並在本機啟動</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-local-development-environment.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定本機開發環境</h3>
+          <p class="card-desc">配置完整的本機開發環境與相依套件</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-google-analytics-and-analyze-traffic.html" data-category="自動化任務">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">自動化任務</span>
+          </div>
+          <h3 class="card-title">設定 Google Analytics 並分析流量</h3>
+          <p class="card-desc">用自然語言分析 Google Analytics 流量資料</p>
+        </a>
+
+        <a class="card" href="prompts/explain-react-component-architecture.html" data-category="探索程式庫">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">探索程式庫</span>
+          </div>
+          <h3 class="card-title">解析 React 元件架構</h3>
+          <p class="card-desc">取得 React 元件的完整分析，含 Props 與 State</p>
+        </a>
+
+        <a class="card" href="prompts/create-database-schema-diagram.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">建立資料庫 Schema 圖表</h3>
+          <p class="card-desc">從資料庫結構生成 Mermaid ER 圖表</p>
+        </a>
+
+        <a class="card" href="prompts/compare-config-files-to-baseline.html" data-category="探索程式庫">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">探索程式庫</span>
+          </div>
+          <h3 class="card-title">比對設定檔與基準值</h3>
+          <p class="card-desc">比對設定檔偵測配置漂移問題</p>
+        </a>
+
+        <a class="card" href="prompts/convert-heic-to-png.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">將 HEIC 轉換為 PNG</h3>
+          <p class="card-desc">將 iPhone 標準照片格式轉換為通用 PNG 格式</p>
+        </a>
+
+        <a class="card" href="prompts/consolidate-data-files-into-one.html" data-category="資料分析">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">資料分析</span>
+          </div>
+          <h3 class="card-title">合併資料檔案</h3>
+          <p class="card-desc">擷取並標準化資料以供分析</p>
+        </a>
+
+        <a class="card" href="prompts/get-my-ip-address.html" data-category="自動化任務">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">取得我的 IP 位址</h3>
+          <p class="card-desc">快速取得你的 IP 位址</p>
+        </a>
+
+        <a class="card" href="prompts/generate-docker-configuration.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">產生 Docker 設定</h3>
+          <p class="card-desc">建立最佳化的 Docker 設定與 Compose 檔案</p>
+        </a>
+
+        <a class="card" href="prompts/optimize-docker-setup.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">最佳化 Docker 設定</h3>
+          <p class="card-desc">產生針對專案需求最佳化的 Docker 設定</p>
+        </a>
+
+        <a class="card" href="prompts/create-folder-with-images.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">建立含圖片的資料夾</h3>
+          <p class="card-desc">示範如何使用 AI 建立檔案與自動化工作流程</p>
+        </a>
+
+        <a class="card" href="prompts/document-ansible-configuration.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">記錄 Ansible 設定</h3>
+          <p class="card-desc">解析 Ansible Playbook 與自動化工作流程</p>
+        </a>
+
+        <a class="card" href="prompts/create-team-onboarding-documentation.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">建立團隊入職文件</h3>
+          <p class="card-desc">為新進開發者產生完整的入職指南</p>
+        </a>
+
+        <a class="card" href="prompts/remove-background-from-profile-picture.html" data-category="最佳化工作流程">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">移除大頭照背景</h3>
+          <p class="card-desc">取得去背的 LinkedIn 或其他用途大頭照</p>
+        </a>
+
+        <a class="card" href="prompts/convert-edoc-to-doc.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">將 EDOC 轉換為 DOC</h3>
+          <p class="card-desc">轉換電腦上的電子簽章文件</p>
+        </a>
+
+        <a class="card" href="prompts/build-github-issues-dashboard.html" data-category="建構功能">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">建構功能</span>
+          </div>
+          <h3 class="card-title">建構 GitHub Issues 儀表板</h3>
+          <p class="card-desc">建立即時追蹤 GitHub Issues 的儀表板</p>
+        </a>
+
+        <a class="card" href="prompts/update-my-cvresume.html" data-category="最佳化工作流程">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">更新我的履歷</h3>
+          <p class="card-desc">快速更新你的履歷，加入新經歷或技能</p>
+        </a>
+
+        <a class="card" href="prompts/rename-bank-statements-by-account.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">整理檔案</span>
+          </div>
+          <h3 class="card-title">依帳戶重新命名銀行對帳單</h3>
+          <p class="card-desc">用智慧重新命名修正雜亂的財務文件名稱</p>
+        </a>
+
+        <a class="card" href="prompts/find-large-receipts-by-vendor.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">整理檔案</span>
+          </div>
+          <h3 class="card-title">依供應商尋找大額收據</h3>
+          <p class="card-desc">找出並整理高金額收據以利費用追蹤</p>
+        </a>
+
+        <a class="card" href="prompts/analyze-error-handling-strategy.html" data-category="探索程式庫">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">探索程式庫</span>
+          </div>
+          <h3 class="card-title">分析錯誤處理策略</h3>
+          <p class="card-desc">理解並記錄錯誤處理方法</p>
+        </a>
+
+        <a class="card" href="prompts/implement-github-issue.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">實作 GitHub Issue</h3>
+          <p class="card-desc">為 GitHub Issue 或功能需求建立可運作的實作</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-new-project-structure.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定新專案結構</h3>
+          <p class="card-desc">建立包含標準結構的完整專案設定</p>
+        </a>
+
+        <a class="card" href="prompts/visualize-microservices-communication.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">視覺化微服務通訊</h3>
+          <p class="card-desc">建立視覺圖表展示微服務互動方式</p>
+        </a>
+
+        <a class="card" href="prompts/document-system-architecture.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">記錄系統架構</h3>
+          <p class="card-desc">取得系統架構的完整概覽</p>
+        </a>
+
+        <a class="card" href="prompts/generate-dev-onboarding-guide.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">產生開發者入職指南</h3>
+          <p class="card-desc">為新進開發者建立逐步文件</p>
+        </a>
+
+        <a class="card" href="prompts/assess-scalability-challenges.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">評估擴展性挑戰</h3>
+          <p class="card-desc">找出潛在的擴展與除錯瓶頸</p>
+        </a>
+
+        <a class="card" href="prompts/document-dependencies-and-tools.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">記錄相依套件與工具</h3>
+          <p class="card-desc">取得所有工具與函式庫的完整概覽</p>
+        </a>
+
+        <a class="card" href="prompts/plan-migration-strategy.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">規劃遷移策略</h3>
+          <p class="card-desc">為程式庫遷移建立完整計畫</p>
+        </a>
+
+        <a class="card" href="prompts/create-git-history-presentation.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">建立 Git 歷史簡報</h3>
+          <p class="card-desc">產生團隊開發活動的視覺簡報</p>
+        </a>
+
+        <a class="card" href="prompts/find-error-patterns-in-logs.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">在日誌中尋找錯誤模式</h3>
+          <p class="card-desc">分析日誌檔案找出並彙整系統問題</p>
+        </a>
+
+        <a class="card" href="prompts/merge-two-pdfs.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">合併兩個 PDF</h3>
+          <p class="card-desc">將多個 PDF 文件合併為一個檔案</p>
+        </a>
+
+        <a class="card" href="prompts/batch-convert-and-rename-images.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">即時輸出</span>
+          </div>
+          <h3 class="card-title">批次轉換並重新命名圖片</h3>
+          <p class="card-desc">批次處理多張圖片的格式轉換</p>
+        </a>
+
+        <a class="card" href="prompts/organize-pdf-invoices-by-date.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">整理檔案</span>
+          </div>
+          <h3 class="card-title">依日期整理 PDF 發票</h3>
+          <p class="card-desc">自動依日期排序並整理 PDF 文件</p>
+        </a>
+
+        <a class="card" href="prompts/remove-duplicate-contacts-from-spreadsheet.html" data-category="資料分析">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">資料分析</span>
+          </div>
+          <h3 class="card-title">從試算表移除重複聯絡人</h3>
+          <p class="card-desc">找出重複項目來清理聯絡人清單</p>
+        </a>
+
+        <a class="card" href="prompts/find-all-todo-comments.html" data-category="探索程式庫">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">探索程式庫</span>
+          </div>
+          <h3 class="card-title">尋找所有 TODO 註解</h3>
+          <p class="card-desc">找出並回報程式庫中所有 TODO 項目</p>
+        </a>
+
+        <a class="card" href="prompts/generate-tests-for-missing-coverage.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">為缺少覆蓋率的部分產生測試</h3>
+          <p class="card-desc">為缺乏適當測試的模組建立測試檔案</p>
+        </a>
+
+        <a class="card" href="prompts/document-api-endpoints.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">記錄 API 端點</h3>
+          <p class="card-desc">將 API 端點轉換為完整文件</p>
+        </a>
+
+        <a class="card" href="prompts/assess-technical-debt.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">評估技術債</h3>
+          <p class="card-desc">取得技術債的完整分析與修復建議</p>
+        </a>
+
+        <a class="card" href="prompts/assess-projects-security.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">評估專案安全性</h3>
+          <p class="card-desc">找出並記錄所有已實施的安全措施</p>
+        </a>
+
+        <a class="card" href="prompts/find-invoices-and-move-them-to-folder.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">整理檔案</span>
+          </div>
+          <h3 class="card-title">尋找發票並移至資料夾</h3>
+          <p class="card-desc">將發票整理到同一資料夾以利會計作業</p>
+        </a>
+
+        <a class="card" href="prompts/visualize-project-architecture.html" data-category="探索程式庫">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">探索程式庫</span>
+          </div>
+          <h3 class="card-title">視覺化專案架構</h3>
+          <p class="card-desc">建立視覺圖表展示系統元件與流程</p>
+        </a>
+
+        <a class="card" href="prompts/generate-architecture-diagram.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">產生架構圖</h3>
+          <p class="card-desc">從程式庫自動產生 Mermaid 架構圖</p>
+        </a>
+
+        <a class="card" href="prompts/document-rest-api-endpoints.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">記錄 REST API 端點</h3>
+          <p class="card-desc">擷取並記錄所有 REST API 端點與範例</p>
+        </a>
+
+        <a class="card" href="prompts/document-graphql-schema.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">記錄 GraphQL Schema</h3>
+          <p class="card-desc">分析並記錄 GraphQL 端點與 Schema</p>
+        </a>
+
+        <a class="card" href="prompts/visualize-database-schema.html" data-category="探索程式庫">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">探索程式庫</span>
+          </div>
+          <h3 class="card-title">視覺化資料庫 Schema</h3>
+          <p class="card-desc">產生含約束條件的資料庫 Schema 視覺圖</p>
+        </a>
+
+        <a class="card" href="prompts/explain-docker-configuration.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">解析 Docker 設定</h3>
+          <p class="card-desc">分析並記錄 Docker 設定與配置</p>
+        </a>
+
+        <a class="card" href="prompts/visualize-terraform-architecture.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">視覺化 Terraform 架構</h3>
+          <p class="card-desc">建立展示 Terraform 基礎架構的圖表</p>
+        </a>
+
+        <a class="card" href="prompts/explain-cicd-pipeline.html" data-category="撰寫文件">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">撰寫文件</span>
+          </div>
+          <h3 class="card-title">解析 CI/CD 流水線</h3>
+          <p class="card-desc">記錄 GitHub Actions 工作流程與最佳化建議</p>
+        </a>
+
+        <a class="card" href="prompts/debug-remote-server-errors.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">除錯遠端伺服器錯誤</h3>
+          <p class="card-desc">透過分析日誌調查並解決伺服器錯誤</p>
+        </a>
+
+        <a class="card" href="prompts/optimize-database-schema.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">最佳化資料庫 Schema</h3>
+          <p class="card-desc">分析資料庫設計以提升效能</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-mysql-database.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定 MySQL 資料庫</h3>
+          <p class="card-desc">安裝並配置最佳化設定的 MySQL 伺服器</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-postgresql-database.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定 PostgreSQL 資料庫</h3>
+          <p class="card-desc">安裝並配置含效能調校的 PostgreSQL 伺服器</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-mongodb-database.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定 MongoDB 資料庫</h3>
+          <p class="card-desc">安裝並配置含副本集的 MongoDB 伺服器</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-redis-server.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定 Redis 伺服器</h3>
+          <p class="card-desc">安裝並配置用於快取的 Redis 伺服器</p>
+        </a>
+
+        <a class="card" href="prompts/set-up-github-actions-cicd.html" data-category="部署設定">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">部署設定</span>
+          </div>
+          <h3 class="card-title">設定 GitHub Actions CI/CD</h3>
+          <p class="card-desc">建立含工作流程設定的自動化測試流水線</p>
+        </a>
+
+        <a class="card" href="prompts/audit-authentication-security.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">稽核身份驗證安全性</h3>
+          <p class="card-desc">對身份驗證系統進行全面安全審查</p>
+        </a>
+
+        <a class="card" href="prompts/analyze-test-coverage-gaps.html" data-category="開發工具">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">開發工具</span>
+          </div>
+          <h3 class="card-title">分析測試覆蓋率缺口</h3>
+          <p class="card-desc">審查現有測試並找出缺少覆蓋的範圍</p>
+        </a>
+
+        <a class="card" href="prompts/manage-wordpress-site-in-natural-language.html" data-category="自動化任務">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">自動化任務</span>
+          </div>
+          <h3 class="card-title">用自然語言管理 WordPress 網站</h3>
+          <p class="card-desc">安裝 WP-CLI 並透過自然語言遠端管理 WordPress</p>
+        </a>
+
+        <a class="card" href="prompts/setting-up-posthog-analytics-with-custom-events.html" data-category="自動化任務">
+          <div class="card-tags">
+            <span class="tag verified">已驗證</span>
+            <span class="tag">自動化任務</span>
+          </div>
+          <h3 class="card-title">設定 PostHog 分析與自訂事件</h3>
+          <p class="card-desc">設定 PostHog 網頁分析與事件追蹤</p>
+        </a>
+
+        <a class="card" href="prompts/organize-my-desktop-files.html" data-category="整理檔案">
+          <div class="card-tags">
+            <span class="tag">新增</span>
+            <span class="tag">整理檔案</span>
+          </div>
+          <h3 class="card-title">整理我的桌面檔案</h3>
+          <p class="card-desc">依檔案類型將桌面檔案整理到子資料夾</p>
+        </a>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2024 Desktop Commander. 版權所有。</p>
+        <nav class="footer-nav">
+          <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://discord.gg/desktopcommander" class="footer-link" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a href="https://www.youtube.com/@DesktopCommander" class="footer-link" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://x.com/DesktopCommande" class="footer-link" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.npmjs.com/package/@wonderwhy-er/desktop-commander" class="footer-link" target="_blank" rel="noopener noreferrer">NPM</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('.card');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+
+          filterBtns.forEach(function (b) {
+            b.classList.remove('active');
+          });
+          btn.classList.add('active');
+
+          cards.forEach(function (card) {
+            if (filter === 'all') {
+              card.style.display = '';
+            } else {
+              var category = card.getAttribute('data-category');
+              card.style.display = (category === filter) ? '' : 'none';
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
