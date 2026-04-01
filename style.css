@@ -2,9 +2,12 @@
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.6; }
 a { color: #7c8aff; text-decoration: none; transition: color 0.2s; }
 a:hover { color: #a0aaff; }
+a:focus-visible { outline: 2px solid #7c8aff; outline-offset: 2px; }
+.filter-btn:focus-visible { outline: 2px solid #7c8aff; outline-offset: 2px; }
+.copy-btn:focus-visible { outline: 2px solid #7c8aff; outline-offset: 2px; }
 
 .header { background: #111; border-bottom: 1px solid #222; padding: 16px 0; position: sticky; top: 0; z-index: 100; }
-.header-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+.header-inner { max-width: 1400px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
 .logo { font-size: 20px; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 8px; }
 .logo svg { width: 28px; height: 28px; }
 .nav { display: flex; gap: 24px; align-items: center; }
@@ -17,21 +20,18 @@ a:hover { color: #a0aaff; }
 .hero h1 { font-size: 42px; font-weight: 800; color: #fff; margin-bottom: 12px; }
 .hero p { font-size: 18px; color: #888; max-width: 600px; margin: 0 auto; }
 
-.filters { max-width: 1200px; margin: 0 auto 32px; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.filters { max-width: 1400px; margin: 0 auto 32px; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .filter-btn { background: #1a1a1a; border: 1px solid #333; color: #aaa; padding: 6px 16px; border-radius: 20px; cursor: pointer; font-size: 13px; transition: all 0.2s; }
 .filter-btn:hover, .filter-btn.active { background: #7c8aff; color: #fff; border-color: #7c8aff; }
 
-.grid { max-width: 1200px; margin: 0 auto; padding: 0 24px 60px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
-.card { background: #141414; border: 1px solid #222; border-radius: 12px; padding: 24px; transition: all 0.2s; display: flex; flex-direction: column; }
+.grid { max-width: 1400px; margin: 0 auto; padding: 0 24px 60px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.card { background: #141414; border: 1px solid #222; border-radius: 10px; padding: 16px; transition: all 0.2s; display: flex; flex-direction: column; }
 .card:hover { border-color: #444; transform: translateY(-2px); }
 .card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .tag { background: #1e1e2e; color: #7c8aff; padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: 500; }
 .tag.verified { background: #1a2e1a; color: #4ade80; }
-.card h3 { font-size: 17px; color: #fff; margin-bottom: 8px; font-weight: 600; }
-.card p { font-size: 14px; color: #888; flex: 1; }
-.card-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 12px; border-top: 1px solid #222; }
-.card-meta { font-size: 12px; color: #666; }
-.card-link { font-size: 13px; font-weight: 600; }
+.card h3 { font-size: 14px; color: #fff; margin-bottom: 6px; font-weight: 600; }
+.card p { font-size: 12px; color: #888; flex: 1; }
 
 /* Detail page */
 .detail-container { max-width: 800px; margin: 0 auto; padding: 40px 24px 80px; }
@@ -61,12 +61,21 @@ a:hover { color: #a0aaff; }
 .footer-links { display: flex; justify-content: center; gap: 24px; margin-bottom: 16px; flex-wrap: wrap; }
 .footer-links a { color: #666; font-size: 13px; }
 .footer-links a:hover { color: #fff; }
-.footer-copy { color: #444; font-size: 12px; }
+.footer-copy { color: #777; font-size: 12px; }
 
+@media (max-width: 1200px) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 960px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
 @media (max-width: 768px) {
   .hero h1 { font-size: 28px; }
-  .grid { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
   .info-grid { grid-template-columns: 1fr; }
-  .nav { gap: 12px; }
+  .nav { gap: 12px; flex-wrap: wrap; }
   .header-inner { flex-wrap: wrap; gap: 12px; }
+}
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
 }

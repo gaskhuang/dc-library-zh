@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>從試算表移除重複聯絡人 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="自動清理雜亂的聯絡人清單 — AI 透過比對姓名、電子郵件和電話號碼識別重複項目，保留最完整的記錄">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander 團隊</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>從位於 [檔案路徑] 的試算表中移除所有重複的聯絡人。找到重複項目時保留最完整的記錄。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>從位於 [檔案路徑] 的試算表中移除所有重複的聯絡人。找到重複項目時保留最完整的記錄。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>智慧比對識別重複，例如辨識「王小明」和「小明 王」為潛在重複，並保留較完整的記錄。不只是簡單的完全比對，而是能理解各種格式差異和資料不一致的情況。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入試算表路徑</li>

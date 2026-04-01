@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>視覺化專案架構 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="將程式庫轉換為清晰的視覺圖表 — AI 分析專案結構、識別元件和關係，並產生展示一切如何連接的架構圖">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>分析位於 [專案路徑] 的專案，建立展示所有元件及其關係的視覺架構圖。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>分析位於 [專案路徑] 的專案，建立展示所有元件及其關係的視覺架構圖。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>檢查專案結構、識別架構元件、對映相依性和資料流，產生 Mermaid 等格式的視覺圖表。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入專案路徑</li>

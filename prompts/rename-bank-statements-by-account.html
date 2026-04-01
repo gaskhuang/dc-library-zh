@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>依帳戶重新命名銀行對帳單 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="將難以辨識的銀行對帳單檔名轉換為有組織、可搜尋的名稱">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander 團隊</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>將 [資料夾] 中的所有銀行對帳單重新命名，使其包含帳戶類型和日期範圍，而非隨機附件名稱。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>將 [資料夾] 中的所有銀行對帳單重新命名，使其包含帳戶類型和日期範圍，而非隨機附件名稱。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>AI 讀取每份文件的帳戶類型和日期資訊，套用一致的命名慣例。讓混亂的對帳單資料夾變得整潔有序，之後查找特定文件時輕鬆快速。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入對帳單資料夾</li>

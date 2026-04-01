@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>為缺少覆蓋率的部分產生測試 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="自動填補測試套件的缺口 — AI 分析程式庫、識別未測試的模組，並產生遵循專案模式的完整測試檔案">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander 團隊</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>分析位於 [專案路徑] 的程式庫測試覆蓋率，識別缺少測試的模組，並產生完整的測試檔案。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>分析位於 [專案路徑] 的程式庫測試覆蓋率，識別缺少測試的模組，並產生完整的測試檔案。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>掃描原始檔案和現有測試找出覆蓋缺口，分析每個未測試模組的功能，產生符合測試框架的測試檔案。生成的測試會遵循專案現有的程式碼風格和測試慣例，直接可以整合進程式庫。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入專案路徑</li>

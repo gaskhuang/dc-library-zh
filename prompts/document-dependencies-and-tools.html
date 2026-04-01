@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>記錄相依套件與工具 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="取得專案技術堆疊的完整清單 — AI 掃描套件檔案、匯入和設定，記錄每個工具、函式庫和相依套件的版本和用途">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander 團隊</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>位於 [專案路徑] 的專案使用了哪些工具、函式庫和相依套件？建立包含版本和用途的摘要。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>位於 [專案路徑] 的專案使用了哪些工具、函式庫和相依套件？建立包含版本和用途的摘要。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>分析專案的套件檔案、匯入和設定，建立所有相依套件的完整摘要。讓開發和維運團隊對技術堆疊有完整的掌握，便於安全審查、版本升級規劃和新成員入職。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入專案路徑</li>

@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>記錄 API 端點 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="即時將 API 程式碼轉換為專業文件 — AI 讀取端點檔案、擷取所有參數、回應類型和驗證需求，然後產生含使用範例的清晰文件">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander 團隊</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>找到這個 API 檔案：[檔名/路徑]。為這個 API 端點產生文件，包括所有參數和回應。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>找到這個 API 檔案：[檔名/路徑]。為這個 API 端點產生文件，包括所有參數和回應。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>分析端點檔案、擷取規格包括參數和回應類型，產生含可直接使用範例的完整文件。讓 API 文件保持與程式碼同步，省去手動撰寫文件的繁瑣工作。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入 API 檔案路徑</li>

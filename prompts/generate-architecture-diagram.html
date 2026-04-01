@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>產生架構圖 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="從程式庫自動產生 Mermaid 架構圖 — AI 追蹤匯入關係和相依性，建立元件連接和資料流的視覺圖">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>為位於 [專案路徑] 的專案建立 Mermaid 架構圖。顯示服務、資料庫和資料流。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>為位於 [專案路徑] 的專案建立 Mermaid 架構圖。顯示服務、資料庫和資料流。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>識別關鍵元件及其互連，產生即時可渲染的 Mermaid 圖表。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入專案位置</li>

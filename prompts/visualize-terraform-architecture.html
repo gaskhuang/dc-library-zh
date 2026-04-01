@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>視覺化 Terraform 架構 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="AI 讀取 .tf 檔案、對映所有資源及其相依性，產生展示完整雲端部署拓撲的架構圖">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>分析位於 [專案路徑] 的 Terraform 設定，建立基礎架構的視覺圖表。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>分析位於 [專案路徑] 的 Terraform 設定，建立基礎架構的視覺圖表。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>檢查 Terraform 檔案、解析資源定義、識別元件相依性，產生雲端部署結構的視覺圖表。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入 Terraform 目錄</li>

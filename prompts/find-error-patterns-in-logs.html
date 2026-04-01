@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>在日誌中尋找錯誤模式 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="AI 掃描日誌尋找錯誤、識別模式，並彙總重要問題">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander 團隊</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>在 [日誌目錄] 中找出過去 24 小時內所有含錯誤的日誌檔案，並彙總錯誤模式。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>在 [日誌目錄] 中找出過去 24 小時內所有含錯誤的日誌檔案，並彙總錯誤模式。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>發現日誌檔案中的重複問題、追蹤錯誤來源，並提供可行動的洞察。讓開發者不需要手動翻閱大量日誌，快速找到最需要關注的問題。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並指向日誌目錄</li>

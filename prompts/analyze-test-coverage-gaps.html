@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>分析測試覆蓋率缺口 - Desktop Commander 提示詞庫</title>
+<meta name="description" content="找出測試套件中缺少什麼 — AI 分析測試與程式庫的對應、識別未測試的函式和邊界案例，並產生具體測試建議">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <div class="info-card"><div class="label">狀態</div><div class="value">新增</div></div>
 <div class="info-card"><div class="label">建立者</div><div class="value">Desktop Commander</div></div>
 </div>
-<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent)">複製</button><code>審查 [專案路徑] 中的所有測試，提供覆蓋範圍摘要以及需要額外測試覆蓋的部分。</code></div></div>
+<div class="detail-section"><h2>提示詞</h2><div class="prompt-box"><button class="copy-btn" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).catch(function(){})">複製</button><code>審查 [專案路徑] 中的所有測試，提供覆蓋範圍摘要以及需要額外測試覆蓋的部分。</code></div></div>
 <div class="detail-section"><h2>功能說明</h2><p>掃描測試檔案並對映到原始碼，識別未測試的模組和關鍵程式碼路徑，產生優先測試建議。</p></div>
 <div class="detail-section"><h2>運作方式</h2><ol>
 <li>執行提示詞並輸入專案路徑</li>
